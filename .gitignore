@@ -1,0 +1,9 @@
+# virtual environment
+.venv/
+# big files: share through Google Drive instead of Git
+checkpoints/
+tb/
+# Python / OS clutter
+__pycache__/
+*.pyc
+.DS_Store

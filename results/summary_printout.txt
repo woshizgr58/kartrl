@@ -1,0 +1,44 @@
+         group       track  runs  completion_mean  completion_std  lap_mean  lap_std  best_lap  return_mean  return_std
+       ai_snow snowtuxpeak     1             1.00             NaN     42.16      NaN      41.3        65.53         NaN
+        ai_zen   zengarden     1             1.00             NaN     32.49      NaN      29.3        47.90         NaN
+            bc  lighthouse     1             0.00             NaN       NaN      NaN       NaN        -9.65         NaN
+         bcppo  lighthouse     3             1.00            0.00     38.62     0.14      38.4        59.02        0.62
+    builtin_ai  lighthouse     1             1.00             NaN     36.10      NaN      34.4        61.73         NaN
+           dqn  lighthouse     3             1.00            0.00     39.76     0.16      39.3        57.13        0.33
+      dqn_snow snowtuxpeak     1             1.00             NaN     48.25      NaN      46.3        58.66         NaN
+           ppo  lighthouse     3             1.00            0.00     38.66     0.18      38.3        59.22        0.06
+   ppo_default  lighthouse     3             1.00            0.00     38.68     0.16      38.4        56.68        0.47
+    ppo_on_zen   zengarden     3             0.00            0.00       NaN      NaN       NaN       -23.16        9.90
+      ppo_snow snowtuxpeak     3             0.67            0.58     44.80     0.14      44.3        68.92        8.27
+ppo_snow_guard snowtuxpeak     3             1.00            0.00     44.62     0.10      44.2        64.01        0.18
+        random  lighthouse     1             0.00             NaN       NaN      NaN       NaN       -23.20         NaN
+           run  seed  steps_to_90pct  final_completion_last50  final_lap_time_last50  total_steps
+           ppo     0         14333.0                     1.00              38.972000       149506
+           ppo     1         16953.0                     1.00              39.134000       149794
+           ppo     2         17214.0                     1.00              38.976000       149246
+           dqn     0         35722.0                     1.00              40.374000       149875
+           dqn     1         46618.0                     0.98              40.553061       149920
+           dqn     2         43523.0                     1.00              40.282000       149808
+         bcppo     0         16305.0                     1.00              38.654000       150084
+         bcppo     1         17896.0                     1.00              38.728000       149715
+         bcppo     2         20237.0                     1.00              38.710000       149789
+   ppo_default     0         17837.0                     1.00              38.794000       149829
+   ppo_default     1         15783.0                     1.00              39.072000       149328
+   ppo_default     2         19795.0                     1.00              38.832000       149789
+      ppo_snow     0        119407.0                     1.00              44.832000       299384
+      ppo_snow     1             NaN                     0.00                    NaN       299824
+      ppo_snow     2        119262.0                     1.00              45.154000       299440
+ppo_snow_guard     0         59387.0                     1.00              45.016000       299338
+ppo_snow_guard     1         68534.0                     0.98              45.359184       298872
+ppo_snow_guard     2         59859.0                     1.00              44.972000       298789
+      dqn_snow     0        256986.0                     0.80              48.967500       299709
+               steps_to_90pct          final_completion_last50       final_lap_time_last50      
+                         mean      std                    mean   std                  mean   std
+run                                                                                             
+bcppo                18146.00  1977.89                    1.00  0.00                 38.70  0.04
+dqn                  41954.33  5614.82                    0.99  0.01                 40.40  0.14
+dqn_snow            256986.00      NaN                    0.80   NaN                 48.97   NaN
+ppo                  16166.67  1593.36                    1.00  0.00                 39.03  0.09
+ppo_default          17805.00  2006.19                    1.00  0.00                 38.90  0.15
+ppo_snow            119334.50   102.53                    0.67  0.58                 44.99  0.23
+ppo_snow_guard       62593.33  5150.18                    0.99  0.01                 45.12  0.21

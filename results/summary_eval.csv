@@ -1,0 +1,14 @@
+group,track,runs,completion_mean,completion_std,lap_mean,lap_std,best_lap,return_mean,return_std
+ai_snow,snowtuxpeak,1,1.0,,42.155,,41.3,65.534,
+ai_zen,zengarden,1,1.0,,32.49,,29.3,47.896,
+bc,lighthouse,1,0.0,,,,,-9.654,
+bcppo,lighthouse,3,1.0,0.0,38.625,0.135,38.4,59.018,0.622
+builtin_ai,lighthouse,1,1.0,,36.095,,34.4,61.734,
+dqn,lighthouse,3,1.0,0.0,39.762,0.163,39.3,57.127,0.329
+dqn_snow,snowtuxpeak,1,1.0,,48.25,,46.3,58.659,
+ppo,lighthouse,3,1.0,0.0,38.657,0.178,38.3,59.218,0.056
+ppo_default,lighthouse,3,1.0,0.0,38.677,0.162,38.4,56.685,0.472
+ppo_on_zen,zengarden,3,0.0,0.0,,,,-23.161,9.9
+ppo_snow,snowtuxpeak,3,0.667,0.577,44.8,0.141,44.3,68.916,8.265
+ppo_snow_guard,snowtuxpeak,3,1.0,0.0,44.618,0.103,44.2,64.013,0.178
+random,lighthouse,1,0.0,,,,,-23.203,

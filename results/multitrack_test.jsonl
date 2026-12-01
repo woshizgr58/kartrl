@@ -1,0 +1,2 @@
+{"label": "ppo_multitrack_s0", "kind": "ppo", "track": "minigolf", "episodes": 20, "mean_return": 3.689322662353523, "completion_rate": 0.4, "mean_lap_time_s": 43.987500000000004, "best_lap_time_s": 40.400000000000006, "mean_progress_m": 536.3054351806641, "split": "test"}
+{"label": "ppo_multitrack_s0", "kind": "ppo", "track": "cornfield_crossing", "episodes": 20, "mean_return": 55.73566802978515, "completion_rate": 0.75, "mean_lap_time_s": 67.14666666666668, "best_lap_time_s": 62.6, "mean_progress_m": 1126.358740234375, "split": "test"}

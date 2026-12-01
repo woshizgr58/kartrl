@@ -1,0 +1,7 @@
+pystk2-gymnasium==0.10.0
+stable-baselines3[extra]==2.9.2
+torch
+numpy
+pandas
+matplotlib
+tensorboard
